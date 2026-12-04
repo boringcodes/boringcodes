@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/github/last-commit/FarukDev/ai-fullstack-advisor?label=Last%20Deploy&style=for-the-badge" />
 </p>
 
-<h1 align="center">Hi, this is Farükツ</h1>
+<h1 align="center">Hi, this is Héctor ツ</h1>
 <h3 align="center">Creative Fullstack Engineer · Data Science & AI</h3>
 
 ---
